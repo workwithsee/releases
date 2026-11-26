@@ -1,0 +1,23 @@
+{
+  "signed": {
+    "_type": "timestamp",
+    "spec_version": "1.0.0",
+    "version": 11,
+    "expires": "2026-11-28T08:41:24.494085190Z",
+    "meta": {
+      "snapshot.json": {
+        "length": 1262,
+        "hashes": {
+          "sha256": "d2ab90cc5035509e22e0c33a3ecf994a7dcd70de64ca39e0e08278823b7aadc3"
+        },
+        "version": 11
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "0391f54f53215d2ad8491a6ca8e78835ec8acd64e0c374e7c547ec282e941839",
+      "sig": "7857bd8ff252a6188e3d9100f3b8acc646303ff8e8be4dccdd79cdccdc4b01063df57239ba10b57f3a8ab049383fb74ebfe233d19f7d72d1e7a339b67411c3bbfc908ab3f00cc7643853d28bfd50a194b40a7999cc8ef691f836ce1e6150a837a7238959c66d03f1b01bb35b4204af30a9ad1ec7260ab01fa9ad0a53080affc83b19d812c0aae42f5d8c1c3aa63b1a6ec8db95e02b75d086ccf25fb0fce29394ffd74c7d0eb66bd5e460726d6ca6a0c4491eafe1b41197b62a1a445d696f8e17a2706c9fe6f84fbb3d3ca1faa1bea0c5ac0aec80141d8e08e8e8df060327a881070fcbd4b04a872ab8b190b5078f83d7507e9f1d62e3cecc63dc05fb1e0dfe0bce1b99482a2bddc8571614407f1790bffd6c049ff91696938f2ddeef5fb1e4644f396f970982243fb36da958787f5d2d724c7fdc05ac3b8f66200b3edca47c5bf2660af4806742bfbafda55e6cc342fd5f701aebcf37b3e40022f208f323f57d273416b9e2efd5749c29176fd994f224f2874f783e2ea66dd7dd1628a97ee716"
+    }
+  ]
+}
