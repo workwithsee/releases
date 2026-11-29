@@ -1,0 +1,111 @@
+{
+  "signed": {
+    "_type": "root",
+    "spec_version": "1.0.0",
+    "consistent_snapshot": true,
+    "version": 1,
+    "expires": "2027-11-29T19:09:30.772866Z",
+    "keys": {
+      "1e486674101daf97cea23ee0acb9cd28f8e23878f5734313914f4fc1732a1d5e": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "5f1c74e674d424de6a3b25ee1bb47c2729283c4b957b870a28b6382c58752182"
+        },
+        "scheme": "ed25519"
+      },
+      "53418e1f55209042ba3a245a6b71682a46c8c8be392adf72cae2756ab4b24ab6": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "5da03087f6c44c30c8584b82058a9891c71902109ba1fc540a263591eb28656a"
+        },
+        "scheme": "ed25519"
+      },
+      "747012cef89b169f600edd3f48adf40d56558308df619aec837d9731bd35d551": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "38a58354d4b3c8d9f8adde26d63ec5c11472f8359c500759259c918ed46a3a47"
+        },
+        "scheme": "ed25519"
+      },
+      "b21798c0144599fb3ab85deabde977d6e4919ce0ebcc3e32fbfaaa01fb387a34": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "e5afb04f46f65fdf0d80aee3b756825c30a14a093357ed3ac4ba37f8d1ccb2e1"
+        },
+        "scheme": "ed25519"
+      },
+      "768c1ba90bd0d57e641105853aafed7dc3fcc3c53d5127a30740b820bdc02f03": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "e02fbdcd6bedca10900f7599195eff38e3c48d018730cd1b6bb89293f85f752f"
+        },
+        "scheme": "ed25519"
+      },
+      "27912bc08a30416764fc66498a788460ddf8fb7687798ac521d8cc815bd4e8c4": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "ba16cb0da481e5f4c24d9263506164c6bdeb093cf69412bf8ac5bd355c64f1c5"
+        },
+        "scheme": "ed25519"
+      },
+      "845d83652fba49facc830b366fe8142387c351226341b1570068927e4c1aa719": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "f9612c4bf733b8aff9dcbc12e1e8dc023cb3411c6e0d30777caf0ccb063e05d1"
+        },
+        "scheme": "ed25519"
+      },
+      "85381216dbc82162c986637e11cbcc82aa990dfe59828942faecadda3cab0ea2": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "9180d6928719914c39c355f52cb01af5af11099016697be5c5791135f64409c0"
+        },
+        "scheme": "ed25519"
+      }
+    },
+    "roles": {
+      "snapshot": {
+        "keyids": [
+          "27912bc08a30416764fc66498a788460ddf8fb7687798ac521d8cc815bd4e8c4"
+        ],
+        "threshold": 1
+      },
+      "timestamp": {
+        "keyids": [
+          "1e486674101daf97cea23ee0acb9cd28f8e23878f5734313914f4fc1732a1d5e"
+        ],
+        "threshold": 1
+      },
+      "root": {
+        "keyids": [
+          "768c1ba90bd0d57e641105853aafed7dc3fcc3c53d5127a30740b820bdc02f03",
+          "53418e1f55209042ba3a245a6b71682a46c8c8be392adf72cae2756ab4b24ab6",
+          "b21798c0144599fb3ab85deabde977d6e4919ce0ebcc3e32fbfaaa01fb387a34"
+        ],
+        "threshold": 2
+      },
+      "targets": {
+        "keyids": [
+          "845d83652fba49facc830b366fe8142387c351226341b1570068927e4c1aa719",
+          "747012cef89b169f600edd3f48adf40d56558308df619aec837d9731bd35d551",
+          "85381216dbc82162c986637e11cbcc82aa990dfe59828942faecadda3cab0ea2"
+        ],
+        "threshold": 2
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "53418e1f55209042ba3a245a6b71682a46c8c8be392adf72cae2756ab4b24ab6",
+      "sig": "ea0d25b064267e102e59e98f99388b895e864060a1646523eb635adf7ccb83b9b2cd734cf36c0382906ef511d6068a0090adbbadbea336fd7b755d7a12aaf108"
+    },
+    {
+      "keyid": "768c1ba90bd0d57e641105853aafed7dc3fcc3c53d5127a30740b820bdc02f03",
+      "sig": "bdbb2232de371e11731f870df22b1b9e037c170d31b5c68573a5202362b75542dca562621fc3196d867e6e6780d7d38bd0378262ce73841944387b2551466400"
+    },
+    {
+      "keyid": "b21798c0144599fb3ab85deabde977d6e4919ce0ebcc3e32fbfaaa01fb387a34",
+      "sig": "a2897fec2a6f3a83074309051fe386b08719d3ebf7cd594b3dde47979c2566bbf650505bbab34659405aea795308e19e958b54ad170d3772df2a42ad764d170a"
+    }
+  ]
+}

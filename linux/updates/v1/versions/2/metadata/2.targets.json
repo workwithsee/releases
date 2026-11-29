@@ -1,0 +1,40 @@
+{
+  "signed": {
+    "_type": "targets",
+    "spec_version": "1.0.0",
+    "version": 2,
+    "expires": "2026-12-29T19:09:30.953904Z",
+    "targets": {
+      "catalog-v2.json": {
+        "length": 1302,
+        "hashes": {
+          "sha256": "f078bd3a79fcb0b3407a917e212d73139b0b0a359acc31a46e056193a105e0ba"
+        }
+      },
+      "catalog.json": {
+        "length": 1303,
+        "hashes": {
+          "sha256": "9ec74c1d4eb933de3f558e38c346d7927559bf512a53702d3c573bc49e2dbc77"
+        }
+      }
+    },
+    "delegations": {
+      "keys": {},
+      "roles": []
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "ce50977cdee38547166cc99276d843d40ff837cf35aa51d734a243d3df10309c",
+      "sig": "80edc19a4078fd770cd903151fb4acca3b05bb301a287f138ce41a8345e1a5b8cd77431134e602eee0e006f975e748c808fb05b4cf7dfe12841513ca43f2640a"
+    },
+    {
+      "keyid": "ae471dfa6bab4fab97812e523089c2969a744b2daa40541ab7035de622b69288",
+      "sig": "4a628275fe0a07712c5efddc821f281fa6cb215e5710201cd023c33da3caa4961c1691b61d04e03dbac5c5d7500bc3937efe26197b950ec37fa49d09f1cad100"
+    },
+    {
+      "keyid": "cb68a97ab4eb92249184c7d449807ea8446da992d8823c7bc554ef53cfce26fc",
+      "sig": "efb0d495fd513ee55001fb6a4f66d4d85aa3b49a92d351e63bd8bcf8e72992c4f53440c7b6183984b42620b3e6b2fc3636aa4d3edefdff576d550cddc87d0f07"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "signed": {
+    "_type": "root",
+    "spec_version": "1.0.0",
+    "consistent_snapshot": true,
+    "version": 1,
+    "expires": "2027-11-29T19:09:30.921883Z",
+    "keys": {
+      "c3f1a6524121b46f2f42ab163be733fff6454fb8ae5b1d01f1c7110dfbbe7a50": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "b522d6abf2af1b7459927b571220909c7e36d0887568d07430568ad91b85d051"
+        },
+        "scheme": "ed25519"
+      },
+      "29d714d85d74838d15d84359eb541f4f6bcfde40fa4882adddbe95fa5472fb53": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "0cb3c832b52d9c7424deb61b40640b4ec8018e85363c363bf9c33ed50c4addd6"
+        },
+        "scheme": "ed25519"
+      },
+      "453a0a8e9098d42377d1cc5d1e0e8fef0f35deb2b270dd93838b751115ab8e06": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "26694b7aa06e5efa02af30ab9bb95c026cfdb85cee9c31bbcb98c9d93d75d43c"
+        },
+        "scheme": "ed25519"
+      },
+      "ce50977cdee38547166cc99276d843d40ff837cf35aa51d734a243d3df10309c": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "b256065edba4bbde5cf5b01b796240a07da387e5076caf10f70e53c8ada63ed7"
+        },
+        "scheme": "ed25519"
+      },
+      "cb68a97ab4eb92249184c7d449807ea8446da992d8823c7bc554ef53cfce26fc": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "9376f3a6fb2766b1df1a216a54894fb07b52bbfdb875e7543d2c580ef5b5308c"
+        },
+        "scheme": "ed25519"
+      },
+      "fa6d8d536cd0de598523afc7fc6c6347bde9b6ea5696d130113f4e825e904e76": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "cf78defdade79a4f76f6c220306a21b6ff309e1fc03f76c35e863612f1fdf5ff"
+        },
+        "scheme": "ed25519"
+      },
+      "ae471dfa6bab4fab97812e523089c2969a744b2daa40541ab7035de622b69288": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "b18034680b66721f1fc3752ea80d7843ff09083e54128aaaf5aaa7a3e7e4f580"
+        },
+        "scheme": "ed25519"
+      },
+      "e98a511083099bc17a05ff87de76f8ac37b35aedd0094354f733005dab0bf37e": {
+        "keytype": "ed25519",
+        "keyval": {
+          "public": "07d7f8854cdac67e3e44187c2c8b8542430abf1691993f6b98f1c044dfdfbadb"
+        },
+        "scheme": "ed25519"
+      }
+    },
+    "roles": {
+      "snapshot": {
+        "keyids": [
+          "e98a511083099bc17a05ff87de76f8ac37b35aedd0094354f733005dab0bf37e"
+        ],
+        "threshold": 1
+      },
+      "targets": {
+        "keyids": [
+          "ce50977cdee38547166cc99276d843d40ff837cf35aa51d734a243d3df10309c",
+          "ae471dfa6bab4fab97812e523089c2969a744b2daa40541ab7035de622b69288",
+          "cb68a97ab4eb92249184c7d449807ea8446da992d8823c7bc554ef53cfce26fc"
+        ],
+        "threshold": 2
+      },
+      "root": {
+        "keyids": [
+          "c3f1a6524121b46f2f42ab163be733fff6454fb8ae5b1d01f1c7110dfbbe7a50",
+          "fa6d8d536cd0de598523afc7fc6c6347bde9b6ea5696d130113f4e825e904e76",
+          "29d714d85d74838d15d84359eb541f4f6bcfde40fa4882adddbe95fa5472fb53"
+        ],
+        "threshold": 2
+      },
+      "timestamp": {
+        "keyids": [
+          "453a0a8e9098d42377d1cc5d1e0e8fef0f35deb2b270dd93838b751115ab8e06"
+        ],
+        "threshold": 1
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "c3f1a6524121b46f2f42ab163be733fff6454fb8ae5b1d01f1c7110dfbbe7a50",
+      "sig": "a954cdab094b0895a6bf18aee9348f09e9b5db7030da06cb9b459fbe52320317a34e0c88a9594813993488e1d0737281ba34e7389be8dd54a255d9221e070b03"
+    },
+    {
+      "keyid": "fa6d8d536cd0de598523afc7fc6c6347bde9b6ea5696d130113f4e825e904e76",
+      "sig": "e53556de0c1b5e100d3917e7baf76b7942e34dca72000d8bd39c41abe92c9618309f957b57fe7050783c64a2987cd9b26c28a622d29a6c37bb96a7d0bbdbda0c"
+    },
+    {
+      "keyid": "29d714d85d74838d15d84359eb541f4f6bcfde40fa4882adddbe95fa5472fb53",
+      "sig": "88d59d170190bbb5ee83ed887a5369808537a06aeaf4eeb527d461a5d892d1d82796f04036c05bf08dab8c75bf43fa7648ceaca7430d67b67df90e5b12b9d30a"
+    }
+  ]
+}
