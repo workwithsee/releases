@@ -1,0 +1,15 @@
+min_version = "2026.4.4"
+
+[tasks.clean]
+description = "Remove local build and coverage output"
+quiet = true
+run = '''
+set -eu
+for path in target coverage; do
+  if [ -L "$path" ]; then
+    echo "Refusing symlink $path" >&2
+    exit 1
+  fi
+done
+rm -rf -- target coverage
+'''
